@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Nepali Royale</string>
+    <string name="game_title_full">NEPALI BATTLE ROYALE</string>
+    <string name="game_subtitle">Kailash Valley • 3D Arena</string>
+    <string name="play_match">DEPLOY</string>
+    <string name="matchmaking_title">MATCHMAKING</string>
+    <string name="shiva_recall_title">SHIVA RECALL</string>
+    <string name="shiva_recall_prayer">OM NAMAH SHIVAYA</string>
+    <string name="jump_from_plane">JUMP</string>
+    <string name="deploy_parachute">CHUTE</string>
+    <string name="drive_vehicle">DRIVE</string>
+    <string name="exit_vehicle">EXIT</string>
+    <string name="pickup_loot">LOOT</string>
+    <string name="medkit_label">HEAL</string>
+    <string name="reload_label">RELOAD</string>
+    <string name="scope_label">ADS</string>
+    <string name="victory_title">Sagarmatha Champion</string>
+    <string name="defeated_title">Fallen in Valley</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="return_lobby">LOBBY</string>
+</resources>

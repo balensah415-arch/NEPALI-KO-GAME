@@ -1,0 +1,6 @@
+{
+  "name": "Nepali Royale",
+  "description": "Landscape-first 3D Nepal-inspired battle royale game featuring a Mahadev Temple, giant Shiva statue, villages, suspension bridges, terraced fields, vehicles, plane drop, shrinking safe zone, and Shiva Recall Prayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
